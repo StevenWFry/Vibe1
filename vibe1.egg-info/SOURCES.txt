@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+vibe1/__init__.py
+vibe1/tui.py
+vibe1/waybar_module.py
+vibe1/weather.py
+vibe1.egg-info/PKG-INFO
+vibe1.egg-info/SOURCES.txt
+vibe1.egg-info/dependency_links.txt
+vibe1.egg-info/entry_points.txt
+vibe1.egg-info/requires.txt
+vibe1.egg-info/top_level.txt

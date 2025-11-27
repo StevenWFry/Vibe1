@@ -1,0 +1,13 @@
+[project]
+name = "vibe1"
+version = "0.1.0"
+description = "Waybar custom module and TUI helper for Omarchy"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31.0",
+]
+
+[project.scripts]
+vibe1-waybar = "vibe1.waybar_module:main"
+vibe1-tui = "vibe1.tui:main"

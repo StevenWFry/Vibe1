@@ -1,0 +1,3 @@
+[console_scripts]
+vibe1-tui = vibe1.tui:main
+vibe1-waybar = vibe1.waybar_module:main
