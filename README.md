@@ -39,7 +39,7 @@ Add a custom module to your Waybar config:
   "custom/vibe1": {
     "return-type": "json",
     "interval": 0,
-    "exec": "vibe1-waybar --terminal \"ghostty\"",
+    "exec": "vibe1-waybar --terminal \"gosttty\"",
     "on-click": "true",
     "tail": true
   }
@@ -49,7 +49,7 @@ Add a custom module to your Waybar config:
 Include `custom/vibe1` in your Waybar `modules-right` or `modules-left` list. The `on-click` flag in Waybar ensures click events are forwarded to the script (no separate shell command needed).
 
 ### Terminal command
-By default `--terminal` is `ghostty`. Override if you use another emulator:
+By default `--terminal` is `gosttty`. Override if you use another emulator:
 ```bash
 vibe1-waybar --terminal \"kitty\"
 ```
